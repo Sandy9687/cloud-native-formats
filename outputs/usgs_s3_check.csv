@@ -1,0 +1,3 @@
+task,seconds_over_internet,same_answer_as_local
+"1 km window, full resolution",2.73,True
+Whole tile at 1/16 size,1.44,True

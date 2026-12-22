@@ -1,0 +1,21 @@
+{
+  "type": "Catalog",
+  "id": "gis-portfolio-cloud-native",
+  "stac_version": "1.1.0",
+  "description": "Static STAC catalog for the cloud-native formats project.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "./catalog.json",
+      "type": "application/json",
+      "title": "Cloud-native formats catalog"
+    },
+    {
+      "rel": "child",
+      "href": "./wyoming-cloud-native-demo/collection.json",
+      "type": "application/json",
+      "title": "Wyoming cloud-native formats demo"
+    }
+  ],
+  "title": "Cloud-native formats catalog"
+}

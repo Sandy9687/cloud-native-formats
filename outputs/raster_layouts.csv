@@ -1,0 +1,3 @@
+file,mb,block,blocks,overviews,layout
+dem_cog.tif,428.38,512 x 512,484,"1/2, 1/4, 1/8, 1/16, 1/32",COG
+dem_strip.tif,297.97,10812 x 1,10812,none,strip

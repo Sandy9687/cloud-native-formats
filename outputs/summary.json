@@ -1,0 +1,43 @@
+{
+  "dem": {
+    "file": "USGS_13_n45w107.tif",
+    "mb": 428.4,
+    "last_modified": "Fri, 14 Aug 2026 17:55:31 GMT"
+  },
+  "parcels": {
+    "count": 35882,
+    "by_county": {
+      "Laramie": 16689,
+      "Sheridan": 19193
+    },
+    "downloaded": "2026-12-22"
+  },
+  "row_group_size": 1000,
+  "raster_ratio_strip_over_cog": {
+    "1 km window, full resolution": 2.11,
+    "Elevation at 25 points": 0.17,
+    "Whole tile at 1/16 size": 25.35
+  },
+  "preview_difference_m": {
+    "median_m": 2.102,
+    "p95_m": 10.483
+  },
+  "vector_hilbert_vs_download_order": {
+    "Downtown Sheridan, 1 km": 2.2,
+    "Ranchettes, north of Cheyenne, 2 km": 2.04,
+    "Story, Sheridan County, 2 km": 8.18
+  },
+  "stac_items_validated": 2,
+  "planetary_computer_items": [
+    {
+      "item": "n45w107-13",
+      "gsd_m": 10,
+      "asset_type": "image/tiff; application=geotiff; profile=cloud-optimized"
+    },
+    {
+      "item": "n45w107-1",
+      "gsd_m": 30,
+      "asset_type": "image/tiff; application=geotiff; profile=cloud-optimized"
+    }
+  ]
+}

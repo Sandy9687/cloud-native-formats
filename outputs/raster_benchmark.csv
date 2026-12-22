@@ -1,0 +1,7 @@
+task,layout,requests,bytes,seconds,shape,mb,share_of_file
+"1 km window, full resolution",Strip GeoTIFF,5,2768896,0.1064,97x137,2.7689,0.0093
+"1 km window, full resolution",COG,3,1310720,0.0248,97x137,1.3107,0.0031
+Whole tile at 1/16 size,Strip GeoTIFF,661,38633472,1.6463,675x675,38.6335,0.1297
+Whole tile at 1/16 size,COG,3,1523712,0.0324,675x675,1.5237,0.0036
+Elevation at 25 points,Strip GeoTIFF,30,1163264,0.0413,25,1.1633,0.0039
+Elevation at 25 points,COG,12,6799360,0.0842,25,6.7994,0.0159

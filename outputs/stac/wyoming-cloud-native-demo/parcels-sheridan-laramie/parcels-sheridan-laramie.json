@@ -1,0 +1,127 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "parcels-sheridan-laramie",
+  "geometry": {
+    "type": "MultiPolygon",
+    "coordinates": [
+      [
+        [
+          [
+            -106.009727317878,
+            44.5567047508646
+          ],
+          [
+            -106.009727317878,
+            45.0013049605192
+          ],
+          [
+            -107.911587452498,
+            45.0013049605192
+          ],
+          [
+            -107.911587452498,
+            44.5567047508646
+          ],
+          [
+            -106.009727317878,
+            44.5567047508646
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            -104.05234097071802,
+            40.998031834444106
+          ],
+          [
+            -104.05234097071802,
+            41.65660979865857
+          ],
+          [
+            -105.28020862145999,
+            41.65660979865857
+          ],
+          [
+            -105.28020862145999,
+            40.998031834444106
+          ],
+          [
+            -104.05234097071802,
+            40.998031834444106
+          ]
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    -107.911587452498,
+    40.998031834444106,
+    -104.05234097071802,
+    45.0013049605192
+  ],
+  "properties": {
+    "title": "Parcels, Sheridan and Laramie counties (parcel number and net acres)",
+    "proj:code": "EPSG:4326",
+    "datetime": "2026-12-22T00:00:00Z"
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json",
+      "title": "Cloud-native formats catalog"
+    },
+    {
+      "rel": "collection",
+      "href": "../collection.json",
+      "type": "application/json",
+      "title": "Wyoming cloud-native formats demo"
+    },
+    {
+      "rel": "parent",
+      "href": "../collection.json",
+      "type": "application/json",
+      "title": "Wyoming cloud-native formats demo"
+    }
+  ],
+  "assets": {
+    "geojson": {
+      "href": "../../../../data/serve/parcels.geojson",
+      "type": "application/geo+json",
+      "title": "GeoJSON",
+      "roles": [
+        "data"
+      ]
+    },
+    "flatgeobuf": {
+      "href": "../../../../data/serve/parcels.fgb",
+      "type": "application/vnd.flatgeobuf",
+      "title": "FlatGeobuf",
+      "roles": [
+        "data"
+      ]
+    },
+    "geoparquet-download-order": {
+      "href": "../../../../data/serve/parcels_download_order.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "GeoParquet, download order",
+      "roles": [
+        "data"
+      ]
+    },
+    "geoparquet-hilbert-sorted": {
+      "href": "../../../../data/serve/parcels_hilbert.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "GeoParquet, Hilbert sorted",
+      "roles": [
+        "data"
+      ]
+    }
+  },
+  "collection": "wyoming-cloud-native-demo"
+}

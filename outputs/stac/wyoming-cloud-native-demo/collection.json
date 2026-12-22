@@ -1,0 +1,57 @@
+{
+  "type": "Collection",
+  "id": "wyoming-cloud-native-demo",
+  "stac_version": "1.1.0",
+  "description": "Elevation and parcel files used to compare cloud-native layouts.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Cloud-native formats catalog"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+      "title": "USGS data: public domain"
+    },
+    {
+      "rel": "item",
+      "href": "./usgs-3dep-13-n45w107/usgs-3dep-13-n45w107.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "item",
+      "href": "./parcels-sheridan-laramie/parcels-sheridan-laramie.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "Cloud-native formats catalog"
+    }
+  ],
+  "title": "Wyoming cloud-native formats demo",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -107.911587452498,
+          40.998031834444106,
+          -104.05234097071802,
+          45.0013049605192
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2026-08-14T17:55:31Z",
+          "2026-12-22T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "license": "other"
+}

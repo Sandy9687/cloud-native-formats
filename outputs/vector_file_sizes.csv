@@ -1,0 +1,5 @@
+format,file,mb
+GeoJSON,parcels.geojson,51.145
+FlatGeobuf,parcels.fgb,23.03
+"GeoParquet, download order",parcels_download_order.parquet,14.752
+"GeoParquet, Hilbert sorted",parcels_hilbert.parquet,13.047
